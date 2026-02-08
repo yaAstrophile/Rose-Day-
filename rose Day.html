@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Happy Rose Day</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Great+Vibes&display=swap');
+
+    body {
+        margin: 0;
+        height: 100vh;
+        background: radial-gradient(circle at top, #2b0000, #0b0000 70%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        overflow: hidden;
+        color: #fff;
+    }
+
+    h1 {
+        margin-top: 40px;
+        font-family: 'Playfair Display', serif;
+        font-size: 2.6rem;
+        letter-spacing: 1px;
+        text-align: center;
+        animation: fadeIn 2.5s ease forwards;
+    }
+
+    .rose-container {
+        position: relative;
+        width: 260px;
+        height: 360px;
+    }
+
+    .stem {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        width: 6px;
+        height: 0;
+        background: linear-gradient(to top, #0b4f1b, #1f8f3a);
+        transform: translateX(-50%);
+        animation: growStem 3s ease forwards;
+        animation-delay: 0.5s;
+    }
+
+    .leaf {
+        position: absolute;
+        width: 80px;
+        height: 40px;
+        background: radial-gradient(circle at right, #2faa4a, #0d5c24);
+        border-radius: 0 100% 0 100%;
+        opacity: 0;
+        animation: leafGrow 2s ease forwards;
+    }
+
+    .leaf.left {
+        left: -60px;
+        bottom: 120px;
+        transform: rotate(-25deg);
+        animation-delay: 2.2s;
+    }
+
+    .leaf.right {
+        right: -60px;
+        bottom: 160px;
+        transform: rotate(155deg);
+        animation-delay: 2.6s;
+    }
+
+    .rose {
+        position: absolute;
+        bottom: 220px;
+        left: 50%;
+        width: 120px;
+        height: 120px;
+        transform: translateX(-50%) scale(0.2);
+        animation: bloom 3.5s ease forwards;
+        animation-delay: 3.2s;
+    }
+
+    .petal {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(circle at top left, #ff4d4d, #7a0000);
+        border-radius: 50%;
+        transform-origin: center;
+        box-shadow: inset -10px -20px 30px rgba(0,0,0,0.3);
+    }
+
+    .petal:nth-child(2) { transform: rotate(25deg); }
+    .petal:nth-child(3) { transform: rotate(-25deg); }
+    .petal:nth-child(4) { transform: rotate(50deg); }
+    .petal:nth-child(5) { transform: rotate(-50deg); }
+
+    .name {
+        margin-bottom: 40px;
+        font-family: 'Great Vibes', cursive;
+        font-size: 2.4rem;
+        color: #ffb3b3;
+        opacity: 0;
+        animation: fadeIn 3s ease forwards;
+        animation-delay: 6.5s;
+    }
+
+    @keyframes growStem {
+        to { height: 240px; }
+    }
+
+    @keyframes leafGrow {
+        to { opacity: 1; }
+    }
+
+    @keyframes bloom {
+        to { transform: translateX(-50%) scale(1); }
+    }
+
+    @keyframes fadeIn {
+        to { opacity: 1; }
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Happy Rose Day Your Highness 👑</h1>
+
+<div class="rose-container">
+    <div class="stem"></div>
+    <div class="leaf left"></div>
+    <div class="leaf right"></div>
+
+    <div class="rose">
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+        <div class="petal"></div>
+    </div>
+</div>
+
+<div class="name">My Rosaline Risa</div>
+
+</body>
+</html>
